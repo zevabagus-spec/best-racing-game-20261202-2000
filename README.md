@@ -1,7 +1,13 @@
-# Sunspire Grand Prix
+# best-racing-game-20261202-2000
 
-A top-down circuit racer in plain JavaScript and canvas — no build step, no network
-requests, everything under `game/` runs offline in desktop Chrome.
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/zevabagus-spec/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/zevabagus-spec/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+Sunspire Grand Prix — a top-down circuit racer in plain JavaScript and canvas, built
+for the [make.fun Best Racing Game bounty](https://make.fun/bounty/best-racing-game-20261202-2000).
+No build step, no network requests, everything under `game/` runs offline in desktop
+Chrome.
 
 Six cars, three laps, one very bendy circuit: a spline-built track with hairpins, a
 pond in the infield and a grandstand at the line. Brake early for the corners, use the
@@ -9,11 +15,9 @@ handbrake to slide, stay off the grass (it is slow), and beat five rival drivers
 brake for the same corners, pick passing lines and are rubber-banded to keep the field
 close all race.
 
-## Play
+## Run it
 
-Serve the folder and open it in a browser:
-
-```
+```sh
 node serve.ts        # then open the local address it prints
 ```
 
@@ -41,3 +45,7 @@ restart, P to pause.
 
 `screenshots/` holds real renders of the game, one per scene in `shots.json`:
 the grid on the title screen, mid-race on lap 2, a lap-3 chase, and the results.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pkrtjm47&utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
